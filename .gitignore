@@ -1,0 +1,50 @@
+# Python
+.venv/
+.venv315/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# PyInstaller
+/build/
+/dist/
+/CNCFlow.spec
+*.exe
+
+# Локальные отчёты, копии, выгрузки и настройки
+*.cncr
+*.cncr-*
+*.sqlite*
+*.db
+Backup/
+*.docx
+!/template.docx
+*.txt
+!/README.txt
+!/requirements.txt
+!/requirements-windows.txt
+!/version_info.txt
+*.json
+*.ini
+*.tmp
+*.log
+*.zip
+
+# Редакторы и Windows
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+
+# Локальные данные и снимки интерфейса
+schedule_[0-9][0-9][0-9][0-9].py
+*.pdf
+*.xlsx
+*.csv
+*.png
+!/liquid.png
+*.jpg
+*.jpeg
+.env
+.env.*
